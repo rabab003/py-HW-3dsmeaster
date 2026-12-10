@@ -1,0 +1,9 @@
+###Q1. Read the content of history.txt line by line and display it.
+
+def read_file():
+    f = open("history.txt", "r")
+
+    for line in f:
+        print(line)
+
+    f.close()
