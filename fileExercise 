@@ -1,0 +1,10 @@
+def count_lines():
+    f = open("story.txt", "r")
+    count = 0
+
+    for line in f:
+        if not line.startswith("A"):
+            count += 1
+
+    print(count)
+    f.close()
